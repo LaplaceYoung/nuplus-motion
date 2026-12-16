@@ -52,6 +52,10 @@ function load(i){
  $('#issue').hidden=true;$('#clip').textContent='CUT '+pad(i+1);$('#format').textContent=w.width+'×'+w.height+' · '+w.fps+' FPS';
  $('#count').textContent=pad(i+1)+' / '+pad(list.length);
  $('h1').textContent=w.title;$('#desc').textContent=w.description||'';
+ const n=$('#notes');n.href=w.notes||'video.md';n.parentElement.hidden=!w.notes;
+ $('#flash-note').hidden=!w.flash;
+ for(const b of [$('#screen'),$('#play')]) if(w.flash)b.setAttribute('aria-describedby','flash-note');else b.removeAttribute('aria-describedby');
+ 
  $('#tools').textContent=[w.subtitle,w.year,...(w.tools||[])].filter(Boolean).join('  /  ');
  $('#source').hidden=!w.source;$('#source').href=w.source||'';$('#save').href=w.src;
  const remote=/^https?:/i.test(w.source);
@@ -107,6 +111,7 @@ if(!list.length){$('#empty').hidden=false}else{
  const cmds={' ':toggle,arrowleft:()=>jump(v.currentTime-1),arrowright:()=>jump(v.currentTime+1),',':()=>step(-1),'.':()=>step(1),l:()=>$('#loop').click(),m:()=>$('#mute').click(),t:()=>$('#theater').click(),f:()=>$('#full').click(),escape:()=>document.body.classList.contains('theater')&&$('#theater').click()};
  const key=e.key.toLowerCase();if(Object.hasOwn(cmds,key)){e.preventDefault();cmds[key]()}
  });
- load(Math.max(0,list.findIndex(w=>encodeURIComponent(w.id)===location.hash.slice(1))));
+ const selectHash=()=>{const i=list.findIndex(w=>encodeURIComponent(w.id)===location.hash.slice(1));const n=Math.max(0,i);if(work!==list[n])load(n)};
+ selectHash();window.addEventListener('hashchange',selectHash);
 }
 if(location.hostname.toLowerCase()==='laplaceyoung.github.io'&&location.pathname.toLowerCase().startsWith('/nuplus-motion/'))$('#github').hidden=false;
