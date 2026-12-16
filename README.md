@@ -25,3 +25,11 @@
 ![MOSS Create · 看见一镜是怎么来的](shot-origins-poster.jpg)
 
 独立动效练习，画面中的无限画布为原创概念演示。参考仅收录出处，不包含原片或原音频。
+
+## 04 / MOSS Image · 布局生图
+
+[打开第 04 支影片](https://laplaceyoung.github.io/nuplus-motion/?v=c83debf23010#moss-image-composition) · [下载可编辑工程](moss-image-composition-source.zip) · [成片 MP4](moss-image-composition.mp4) · [制作说明 video.md](moss-image-composition-video.md)
+
+![MOSS Image · 布局生图](moss-image-composition-poster.jpg)
+
+独立动效练习，布局编辑器和画面均为重绘概念演示，不代表现网行为。参考仅收录出处，不包含参考影片、界面、品牌资产或原音频。

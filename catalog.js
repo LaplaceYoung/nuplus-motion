@@ -154,5 +154,60 @@ window.NUPLUS_CATALOG = [
         "title": "片尾"
       }
     ]
+  },
+  {
+    "id": "moss-image-composition",
+    "published": true,
+    "title": "MOSS Image · 布局生图",
+    "subtitle": "MOSS Image · Composition",
+    "description": "独立动效练习。把区域、参考与构图放进同一个设计过程。画面为原创概念演示，不代表现网能力。",
+    "year": 2026,
+    "category": "动效复刻练习",
+    "src": "moss-image-composition.mp4",
+    "poster": "moss-image-composition-poster.jpg",
+    "filmstrip": "moss-image-composition-filmstrip.jpg",
+    "source": "moss-image-composition-source.zip",
+    "notes": "moss-image-composition-video.md",
+    "flash": false,
+    "fps": 30.0,
+    "width": 1920,
+    "height": 1080,
+    "duration": 38.533333,
+    "tools": [
+      "Python",
+      "OpenGL",
+      "Pillow",
+      "FFmpeg"
+    ],
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "布局开场"
+      },
+      {
+        "time": 5.33333333,
+        "title": "提取画面区域"
+      },
+      {
+        "time": 10.8,
+        "title": "探索构图变体"
+      },
+      {
+        "time": 15.3,
+        "title": "切换画幅"
+      },
+      {
+        "time": 20.03333333,
+        "title": "重用布局"
+      },
+      {
+        "time": 28.36666667,
+        "title": "构图工作区"
+      },
+      {
+        "time": 34.2,
+        "title": "片尾"
+      }
+    ]
   }
 ];
