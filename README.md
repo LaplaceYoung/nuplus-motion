@@ -17,3 +17,11 @@
 ![MOSS Create · 从白模到镜头](white-model-to-shot-poster.jpg)
 
 独立动效练习，画面中的工作台为原创概念演示，不代表现网产品能力。
+
+## 03 / MOSS Create · 看见一镜是怎么来的
+
+[打开第 03 支影片](https://laplaceyoung.github.io/nuplus-motion/#shot-origins) · [下载可编辑工程](shot-origins-source.zip) · [成片 MP4](shot-origins.mp4) · [制作说明 video.md](shot-origins-video.md)
+
+![MOSS Create · 看见一镜是怎么来的](shot-origins-poster.jpg)
+
+独立动效练习，画面中的无限画布为原创概念演示。参考仅收录出处，不包含原片或原音频。

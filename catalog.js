@@ -101,5 +101,58 @@ window.NUPLUS_CATALOG = [
         "title": "片尾"
       }
     ]
+  },
+  {
+    "id": "shot-origins",
+    "published": true,
+    "title": "MOSS Create · 看见一镜是怎么来的",
+    "subtitle": "See Where a Shot Comes From",
+    "description": "独立动效练习。从参考素材与连线出发，沿画布追溯一个镜头。画面为原创概念演示，不代表现网能力。",
+    "year": 2026,
+    "category": "动效复刻练习",
+    "src": "shot-origins.mp4",
+    "poster": "shot-origins-poster.jpg",
+    "filmstrip": "shot-origins-filmstrip.jpg",
+    "source": "shot-origins-source.zip",
+    "notes": "shot-origins-video.md",
+    "flash": false,
+    "fps": 60.0,
+    "width": 1920,
+    "height": 960,
+    "duration": 30.0,
+    "tools": [
+      "Python",
+      "FFmpeg"
+    ],
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "沿线进入"
+      },
+      {
+        "time": 4.68333333,
+        "title": "镜头的参考素材"
+      },
+      {
+        "time": 9.06666667,
+        "title": "看见来路"
+      },
+      {
+        "time": 11.0,
+        "title": "并行镜头"
+      },
+      {
+        "time": 15.56666667,
+        "title": "追溯连线"
+      },
+      {
+        "time": 21.73333333,
+        "title": "终端输入"
+      },
+      {
+        "time": 26.5,
+        "title": "片尾"
+      }
+    ]
   }
 ];

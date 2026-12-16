@@ -49,6 +49,9 @@ function step(dir){v.pause();jump((Math.round(v.currentTime*work.fps)+dir)/work.
 function load(i){
  const w=list[i];work=w;v.pause();v.poster=w.poster||'';v.src=w.src;v.load();
  duration=w.duration||1;frame=1/w.fps;
+ const valid=Number.isFinite(w.width)&&Number.isFinite(w.height)&&w.width>0&&w.height>0;
+ $('#stage').style.aspectRatio=valid?(w.width+' / '+w.height):'16 / 9';
+ 
  $('#issue').hidden=true;$('#clip').textContent='CUT '+pad(i+1);$('#format').textContent=w.width+'×'+w.height+' · '+w.fps+' FPS';
  $('#count').textContent=pad(i+1)+' / '+pad(list.length);
  $('h1').textContent=w.title;$('#desc').textContent=w.description||'';
