@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101112">
+<title>Nuplus Motion</title>
+<link rel="icon" href="./favicon.svg">
+<link rel="stylesheet" href="./studio.css">
+<script src="./catalog.js" defer></script>
+<script src="./studio.js" defer></script>
+</head>
+<body>
+<header>
+<div class="brand"><img src="./mark-dark.svg" width="44" height="32" alt="">Nuplus Motion</div>
+<div class="fill"></div>
+<button id="help" aria-label="键盘快捷键" title="键盘快捷键" data-icon="keys"></button>
+<a hidden id="github" href="https://github.com/LaplaceYoung/nuplus-motion" rel="noopener noreferrer" target="_blank"><span data-icon="git"></span>GitHub<span data-icon="out"></span></a>
+</header>
+<main hidden>
+<section id="deck" aria-label="放映台">
+<div class="bar"><span id="signal"></span><span id="status">READY</span><span class="line"></span><span id="clip"></span><div class="fill"></div><span id="format"></span><button id="theater" aria-label="专注模式" title="专注模式 (T)" data-icon="wide"></button></div>
+<p id="flash-note"><b>闪光提示</b>　影片含快速切换和高对比闪光。</p><div id="stage">
+<video playsinline preload="metadata" aria-label="成片"></video>
+<button id="screen" aria-describedby="flash-note" aria-label="播放"><span data-icon="play"></span></button>
+<p id="issue" role="status" hidden></p>
+</div>
+<div id="console">
+<div class="row">
+<output id="counter" aria-label="当前时码"></output><span id="end"></span>
+<div class="transport">
+<button id="prev" title="上一帧 (,)" aria-label="上一帧" data-icon="prev"></button>
+<button id="play" aria-describedby="flash-note" title="播放 (空格)" aria-label="播放" data-icon="play"></button>
+<button id="next" title="下一帧 (.)" aria-label="下一帧" data-icon="next"></button></div>
+<div class="fill"></div>
+<button id="mute" aria-label="静音" title="静音 (M)" data-icon="sound"></button>
+<button id="loop" aria-label="循环播放" title="循环播放 (L)" data-icon="loop"></button>
+<button id="full" aria-label="全屏" title="全屏 (F)" data-icon="full"></button>
+</div>
+<div id="timeline">
+<div id="numbers"></div>
+<div id="strip"></div>
+<div id="needle"></div>
+<input id="seek" aria-label="播放进度" type="range" min="0" max="10" step="any" value="0">
+<output id="hint" hidden></output></div></div>
+</section>
+<aside>
+<div class="bar"><span>WORK INDEX</span><div class="fill"></div><span id="count"></span></div>
+<div id="queue" aria-label="作品列表"></div>
+<section id="info" aria-live="polite">
+<h1></h1><p id="desc"></p><p class="production-notes"><a href="./video.md" download>制作说明 · video.md</a></p>
+<div id="chapters"></div>
+<div class="materials"><div id="tools"></div>
+<div class="files">
+<a id="source" download><span data-icon="box"></span><span id="filelabel">下载工程</span><span data-icon="down"></span></a>
+<a id="save" download title="下载成片" aria-label="下载成片" data-icon="film"></a>
+</div></div></section>
+</aside>
+</main>
+<p id="empty" hidden>暂无可放映作品</p>
+<dialog aria-labelledby="keytitle">
+<div class="row"><strong id="keytitle">快捷键</strong><div class="fill"></div><button data-icon="close" id="close" aria-label="关闭"></button></div>
+<dl><dt>播放 / 暂停</dt><dd>Space</dd><dt>前后 1 秒</dt><dd>← &nbsp; →</dd><dt>上一帧 / 下一帧</dt><dd>, &nbsp; .</dd><dt>静音</dt><dd>M</dd><dt>循环播放</dt><dd>L</dd><dt>专注模式</dt><dd>T</dd><dt>全屏</dt><dd>F</dd></dl>
+</dialog>
+<noscript>请开启 JavaScript 后查看作品。</noscript>
+</body>
+</html>
